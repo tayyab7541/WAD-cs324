@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Travel Vault Registration</title>
+
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="054_Nasiba.css">
+    <script type="module" src="054_Nasiba.js"></script>
+</head>
+
+<body>
+
+    <header></header>
+
+    <div class="form-container">
+
+        <h1>Travel Vault Registration</h1>
+
+        <form id="registration-form">
+
+            <label>Full Name</label>
+            <input type="text" id="full-name" placeholder="Enter your name">
+            <span class="error" id="name-error"></span>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+            <span class="error" id="email-error"></span>
+
+            <label>Age</label>
+            <input type="number" id="age" placeholder="Enter your age">
+            <span class="error" id="age-error"></span>
+
+            <label>Phone Number</label>
+            <input type="text" id="phone" placeholder="Enter phone number">
+            <span class="error" id="phone-error"></span>
+
+            <label>Gender</label>
+
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Male"> Male
+
+            <span class="error" id="gender-error"></span>
+
+            <label>Preferred Travel Type</label>
+
+            <select id="travel-type">
+                <option value="">Select travel type</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Family">Family</option>
+                <option value="Historical">Historical</option>
+                <option value="Nature">Nature</option>
+            </select>
+
+            <span class="error" id="travel-error"></span>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p id="success-message"></p>
+
+    </div>
+
+    <footer></footer>
+
+</body>
+</html>

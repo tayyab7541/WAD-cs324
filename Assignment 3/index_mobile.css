@@ -1,0 +1,188 @@
+ :root{
+--primary-color:#00B4D8;
+font-family: Arial, sans-serif;
+}
+
+*{
+padding:0px;
+margin:0px;
+}
+
+@media only screen and (min-width:350px) and (max-width:767px){
+
+body{background-color: rgb(243, 241, 241);}
+header{
+  display: inline-flex;
+  flex-direction: column;
+}
+
+.head_bckg{
+  background-color: aquamarine;
+  z-index: 100%;
+  position: fixed;
+  height: 100%;
+
+}
+
+/*hide the button when clicked*/
+
+.button_hide{
+display:none;
+} 
+#btn_humbergur{   /*for the humbergur button styling*/
+  margin-left: 10px;
+  margin-top: 10px;
+  padding:10px;
+  position: fixed;
+  top: 10px;
+  background-color: rgb(85, 125, 235);
+  border-radius: 10%;
+
+}
+.icon_txt{ /*this is to place the icon and text in the same lin*/
+  display: flex;
+  align-items: center;
+}
+
+header a{
+  display: none;
+}
+.hamburger{
+  visibility: visible;
+  display: flex;
+  flex-direction: column;
+    width: 200px;
+}
+header a img{
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  margin-right:10px;
+}
+
+ a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+padding:10px;
+}
+
+/* this is to hide the intial label so that when orignal label is shown there is no movement of content */
+#total_days{ 
+  color:rgb(243, 241, 241);
+  font:20px;
+  padding:10px;
+}
+.total_days{ 
+  background-color: red;
+}
+/*This is start of the code for styling of cards */
+
+/* to give colored border to the images using event delegation */
+.border_color{   
+  border:1.7px solid red;
+}
+#sort_filt{
+  display: flex;
+  align-items: center;
+  margin: 20px;
+  gap: 30px;
+  justify-content: center;
+}
+#Filter{
+
+  padding: 10px;
+  margin-right: 5px;
+} 
+#sort{
+  padding:10px;
+  margin-right: 5px;
+}
+
+ .marg_padd{  
+              padding:10px; 
+              overflow: hidden; }
+
+  .display{ /*for making the anchor to be block in indx*/
+    display:block;
+  }
+
+   .img_style{/* for image size fixing on img in indx*/
+    height: 600px;
+    width:100%; 
+    border-top-left-radius: 8%;
+    border-top-right-radius: 8%;
+  }
+
+ .justify{ /* this is to place the title of card in center to row*/
+  display: flex;
+  justify-content: center;
+}
+
+.contact{
+margin-bottom:30px;
+font-size:18px;
+}
+
+/*  to give border round the card*/
+.border{ 
+  border: 3px solid black;
+  border-radius: 5%;
+  margin:auto;
+}
+ 
+.disp{ /*to display cards in column direction*/
+  display: flex;
+  flex-direction: column;
+  padding:20px;
+  gap: 15px;
+}; 
+#images{overflow: hidden;}
+
+#images img{
+  gap: 10px;
+  margin:19px;
+  width:90%;
+  height:550px;
+  border-radius: 5%;
+}
+
+/*This is the end of code for styling of cards */
+
+.footer{
+height:160px;
+background-color:var(--primary-color);
+border:3px solid black;
+display:flex;
+flex-direction:column;
+justify-content:center;
+width:95%;
+margin:auto;
+padding:15px;
+}
+
+.foot_img{ 
+height:50px;
+width:50px; 
+border-radius:30%;
+}
+
+.foot_container{
+display:flex;
+justify-content:space-evenly;
+}
+
+.copyright,.contact{
+margin:15px;
+font-size:18px;
+}
+
+ .foot_img{ 
+height:50px;
+width:50px; 
+border-radius:30%;
+}
+
+}
+
+

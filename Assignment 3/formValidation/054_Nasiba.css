@@ -1,0 +1,124 @@
+
+:root {
+    --primary-color: #00B4D8;
+    font-family: Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6f7;
+    color: #222;
+}
+
+/* Form container */
+
+.form-container {
+    width: 90%;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+}
+
+.form-container h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.form-container p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Form fields */
+
+form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input:not([type="radio"]),
+form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+form input[type="radio"] {
+    margin: 10px;
+}
+
+form input:focus,
+form select:focus {
+    outline: 2px solid var(--primary-color);
+}
+
+.focused {
+    background-color: #f0fcff;
+}
+
+/* Error styling */
+
+.error {
+    display: block;
+    color: red;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.invalid {
+    border: 2px solid red !important;
+    background-color: #fff0f0;
+}
+
+/* Submit button */
+
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #0096b5;
+}
+
+/* Success message */
+
+#success-message {
+    color: green;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Mobile screen */
+
+@media screen and (max-width: 600px) {
+
+    .form-container {
+        width: 95%;
+        padding: 15px;
+        margin: 20px auto;
+    }
+
+    .form-container h1 {
+        font-size: 22px;
+    }
+}
