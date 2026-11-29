@@ -28,7 +28,7 @@ Assignment3/
 
 | Roll No. | Name | Role (Leader / Member) | Vercel URL | GitHub URL |
 | --- | --- | --- | --- | --- |
-| 04072413xyz | Group Member 1 | Leader | https://... | https://github.com/... |
+| 04072413011 | Group Member 1 | Muhammad Tayyab | https://wad3.vercel.app/index.html |https://github.com/tayyab7541/WAD-cs324/edit/main/Assignment3(https://github.com/tayyab7541/WAD-cs324/tree/main/Assignment%203
 | 04072413xyz | Group Member 2 | Member | https://... | https://github.com/... |
 
 # Contributions
