@@ -2,7 +2,7 @@ import { nav_bar,footer } from "./pages/js/nav_footer.js";
 document.addEventListener("DOMContentLoaded",()=>{
   
 //Arrays for dynamic content creation
-let links=["pages/Statistics.html","pages/Statistics.html","pages/Statistics.html","pages/01-Trip.html#islamabad-gallery","pages/01-Trip.html#naran-gallery","pages/01-Trip.html#gligit-gallery","pages/01-Trip.html#lahore-gallery","pages/01-Trip.html#faislabad-gallery"];
+let links=["pages/html/01-Trips.html","pages/html/01-Trips.html","pages/html/01-Trips.html","pages/html/01-Trips.html#islamabad-gallery","pages/html/01-Trips.html#naran-gallery","pages/html/01-Trips.html#gligit-gallery","pages/html/01-Trips.html#lahore-gallery","pages/html/01-Trips.html#faislabad-gallery"];
 let days=[150,15,5000,15,30,45,50,10]
 let titles=["Toatal Trips","Places Visited","Total Photos","Islamabad","Naran Kaghan","Gilgit","Lahore","Faislabad"];
 
